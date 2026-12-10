@@ -45,7 +45,7 @@ The switches on the Nexys A7 are used for the inputs and operation selection, wh
 
 The carry-save multiplier was tested using Behavioral Simulation in Vivado.
 
-![Simulation Waveform](simulation.png)()
+![Simulation Waveform](simulation.png)(https://github.com/jmasangkay/ECE3300-Lab1/blob/main/Simulation/Screenshot%202026-12-09%20213111.png)
 
 The required test cases were:
 
